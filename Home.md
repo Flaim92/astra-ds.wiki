@@ -13,7 +13,9 @@
 ![Функции Discord](https://img.shields.io/badge/функции_Discord-86%25-f0b232)
 ![Лицензия](https://img.shields.io/badge/лицензия-GPL--3.0-blue)
 
-[Скачать](https://github.com/Flaim92/astra-ds/releases/latest) · [Код](https://github.com/Flaim92/astra-ds) · [История версий](История-версий) · [Возможности](Возможности) · [Планы](Планы)
+**📣 [Канал в Telegram](https://t.me/astradsoff): новости, релизы и обсуждение**
+
+[Скачать](https://github.com/Flaim92/astra-ds/releases/latest) · [Telegram](https://t.me/astradsoff) · [Код](https://github.com/Flaim92/astra-ds) · [История версий](История-версий) · [Возможности](Возможности) · [Планы](Планы)
 
 </div>
 

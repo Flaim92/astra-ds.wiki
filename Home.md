@@ -6,7 +6,7 @@
 
 **Клиент Discord на C, которому хватает около 3 МБ памяти**
 
-![Версия](https://img.shields.io/badge/версия-0.2.8-5865F2)
+![Версия](https://img.shields.io/badge/версия-0.2.9-5865F2)
 ![Windows и Linux](https://img.shields.io/badge/Windows%20%7C%20Linux-готово-2ea44f)
 ![macOS](https://img.shields.io/badge/macOS-не_протестирована-f0b232)
 ![Память](https://img.shields.io/badge/память_в_простое-~2,9_МБ-5865F2)
